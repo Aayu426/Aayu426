@@ -1,0 +1,35 @@
+{
+  "username": "Aayu426",
+  "name": "Aayush Pachchigar",
+  "ascii_name": "AAYUSH",
+  "role": "Cybersecurity Student // Forensics · AppSec · Embedded",
+  "location": "Surat, Gujarat",
+  "taglines": [
+    "Hunting bugs before they hunt you.",
+    "Evidence doesn't lie. Logs sometimes do.",
+    "Breaking things (legally) to learn how they fail.",
+    "1st place @ CDAC Hackathon, VIT Vellore (ARGUS)"
+  ],
+  "modules": ["python", "typescript", "kotlin", "react", "nextjs", "flask", "fastapi", "esp32"],
+  "chat": [
+    { "q": "quick intro?", "a": "I'm Aayush, a cybersecurity student building hands-on projects in digital forensics, application security, AI-assisted analysis and embedded systems." },
+    { "q": "what do you build?", "a": "Forensics tooling like ARGUS, cyber-physical security with ESP32 sensors (ARES), and vulnerable-vs-patched apps for security training (TrustIssues)." },
+    { "q": "tech you reach for?", "a": "Python, TypeScript, Kotlin, React, Next.js, Flask, FastAPI, Streamlit, ESP32, MQTT, OpenCV." },
+    { "q": "and right now?", "a": "Sharpening skills on TryHackMe and turning hackathon prototypes into real tools. Always up for a collab." }
+  ],
+  "projects": [
+    { "name": "ARGUS", "tag": "[FORENSICS]", "url": "https://github.com/Aayu426/ARGUS", "desc": "Evidence integrity, chain of custody, stylometry and graph analysis. 1st place, CDAC Hackathon." },
+    { "name": "ARES", "tag": "[CPS-SEC]", "url": "https://github.com/Aayu426/ARES---C2C", "desc": "ESP32 sensor security with signed telemetry, witnesses and an adaptive trust engine." },
+    { "name": "TrustIssues", "tag": "[APPSEC]", "url": "https://github.com/Aayu426/TrustIssues", "desc": "Paired vulnerable and patched Flask apps for authorized security training." },
+    { "name": "BIGDADDYSCHOLAR", "tag": "[FRAUD-AI]", "url": "https://github.com/Aayu426/BIGDADDYSCHOLAR", "desc": "Local cyber-fraud analysis with legal-reference retrieval and URL reputation checks." },
+    { "name": "LeonardoCtl", "tag": "[HARDWARE]", "url": "https://github.com/Aayu426/android-arduino-hid-controller", "desc": "Jetpack Compose app + Arduino Leonardo for Bluetooth HID demos." }
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/aayush-pachchigar-8783873a1/",
+    "tryhackme": "https://tryhackme.com/p/pachchigaraayush1804",
+    "email": "",
+    "portfolio": "",
+    "twitter": "",
+    "leetcode": ""
+  }
+}
